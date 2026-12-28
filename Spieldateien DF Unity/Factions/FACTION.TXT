@@ -2318,7 +2318,7 @@ maxf: 90
 
 	#373
 	type: 4
-	name: Kr#he
+	name: Krähe
 	rep: 0
 	summon: -1
 	region: 18
@@ -2465,7 +2465,7 @@ maxf: 90
 
 	#805
 	type: 3
-	name: Schattensch#tzer
+	name: Schattenschätzer
 	rep: 0
 	summon: -1
 	region: -1
@@ -4785,7 +4785,7 @@ vam: 155
 
 	#416
 	type: 2
-	name: Orden des Skarab#us
+	name: Orden des Skarabäus
 	rep: 0
 	summon: -1
 	region: 52
