@@ -1105,7 +1105,7 @@
                     "an",
                     "ien"
                 ]
-            }
+            },
 			{
                 "setIndex": 3,
                 "parts": [
@@ -1116,7 +1116,7 @@
                     "Marquis",
                     "Herzog"
                 ]
-            },
+            }
         ]
     }
 }
